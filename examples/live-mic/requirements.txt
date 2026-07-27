@@ -1,0 +1,9 @@
+# Tier 2 (live mic). Runs on the HOST, not in Docker — it needs your microphone and display.
+#
+# pipecat + the providers this example uses. `local` pulls pyaudio (mic + Tk window);
+# it needs system libs: portaudio + tk (see bot.py's docstring).
+pipecat-ai[local,silero,deepgram,elevenlabs,groq]~=1.4
+# The Ojin avatar adapter for pipecat (pulls ojin-client transitively).
+pipecat-ojin @ git+https://github.com/ojinai/pipecat-ojin.git@main
+python-dotenv
+loguru

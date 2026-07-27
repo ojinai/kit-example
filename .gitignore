@@ -1,0 +1,5 @@
+.env
+out/
+*.tar.gz.gpg
+__pycache__/
+docker-compose.override.yml

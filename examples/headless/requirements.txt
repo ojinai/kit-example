@@ -1,0 +1,6 @@
+# Tier 1 (headless) needs exactly two things — no cloud accounts, no system ffmpeg.
+# The Ojin python SDK: speaks the container's websocket protocol and hands back decoded
+# RGB frames. `[stv]` pulls the speech-to-video client used by main.py.
+ojin-client[stv] @ git+https://github.com/ojinai/python-sdk.git@main
+# Ships its own ffmpeg binary, so the MP4 mux needs nothing installed on the host.
+imageio-ffmpeg>=0.5,<1.0
